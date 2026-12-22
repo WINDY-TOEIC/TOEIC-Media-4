@@ -1,0 +1,36 @@
+{
+  "repo": "TOEIC-Media-4",
+  "prefixes": [
+    "hacker 3",
+    "ets 2019",
+    "ets 2018"
+  ],
+  "folders": [
+    "ets 2018 test 1",
+    "ets 2018 test 2",
+    "ets 2018 test 3",
+    "ets 2018 test 4",
+    "ets 2018 test 5",
+    "ets 2019 test 1",
+    "ets 2019 test 2",
+    "ets 2019 test 3",
+    "ets 2019 test 4",
+    "ets 2019 test 5",
+    "hacker 3 test 1",
+    "hacker 3 test 10",
+    "hacker 3 test 2",
+    "hacker 3 test 3",
+    "hacker 3 test 4",
+    "hacker 3 test 5",
+    "hacker 3 test 6",
+    "hacker 3 test 7",
+    "hacker 3 test 8",
+    "hacker 3 test 9"
+  ],
+  "fileCount": 1822,
+  "totalBytes": 995656502,
+  "samplePaths": [
+    "Media/ets 2018 test 1/audio/zenlish-1-01.mp3",
+    "Media/ets 2018 test 1/images/zenlish-1-15.png"
+  ]
+}
